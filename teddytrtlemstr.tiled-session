@@ -1,0 +1,42 @@
+{
+    "activeFile": "new map.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "fileStates": {
+        "new map.tmx": {
+            "scale": 2,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 230,
+                "y": 190.5
+            }
+        },
+        "tileset.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 2
+        }
+    },
+    "last.imagePath": "C:/Users/comma/OneDrive/Documents/Teddy/assets/kenney_desert-shooter-pack_1.0/PNG/Weapons/Tiles",
+    "map.height": 100,
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 100,
+    "openFiles": [
+        "tileset.tsx",
+        "new map.tmx"
+    ],
+    "project": "teddytrtlemstr.tiled-project",
+    "recentFiles": [
+        "tileset.tsx",
+        "new map.tmx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    },
+    "tileset.type": 1
+}
